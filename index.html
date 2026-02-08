@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ZEESHU TOOLS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>ZEESHU TEXT TO SPEECH TOOL 🌍</h2>
+
+    <select id="language">
+        <option value="en">English</option>
+        <option value="ur">Urdu</option>
+        <option value="hi">Hindi</option>
+        <option value="es">Spanish</option>
+        <option value="fr">French</option>
+        <option value="de">German</option>
+    </select>
+
+    <textarea id="text" placeholder="Type your text here..."></textarea>
+
+    <button onclick="generateSpeech()">Generate Voice</button>
+
+    <audio id="audio" controls></audio>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
